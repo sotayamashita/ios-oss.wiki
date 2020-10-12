@@ -1,4 +1,7 @@
-`make bootstrap` fails.
+## `make bootstrap` fails.
+
+### Environments
+- Xcode 12.0.1
 
 ### Reference
 - https://github.com/Carthage/Carthage/issues/3019
