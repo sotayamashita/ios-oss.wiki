@@ -1,3 +1,4 @@
+## Troubleshooting
 ### `bin/carthage.sh: line 46: 34242 Segmentation fault: 11  carthage update --platform iOS`
 
 ```
